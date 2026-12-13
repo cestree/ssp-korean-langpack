@@ -59,6 +59,13 @@ info.gcsakura.deny,robots.txt 또는 install.txt로 인해 등록이 거부되�
 info.gcsakura.nohomeurl,homeurl을 찾을 수 없습니다. 업데이트 비대응 고스트는 등록할 수 없습니다.
 info.gcsakura.nocraftman,craftman/craftmanw/craftmanurl 중 하나를 찾을 수 없습니다. 제작자 정보가 불완전한 고스트는 등록할 수 없습니다.
 info.gcsakura.disconnect,GC사쿠라에 접속할 수 없었습니다.
+info.gcsakura.registered,GC사쿠라에 등록되었습니다.
+info.gcsakura.invalid,고스트 이름 또는 URL의 형식이 올바르지 않아 등록할 수 없습니다.
+info.gcsakura.invalidghost,업데이트 파일의 ghost/master 아래에 파일이 없어 등록할 수 없습니다. 이 위치는 고스트의 업데이트 장소가 아닙니다.
+info.gcsakura.blacklist,이 고스트는 등록할 수 없습니다.
+info.gcsakura.notfound,업데이트 파일 또는 descript.txt를 가져올 수 없습니다. 나중에 다시 시도해 주십시오.
+info.gcsakura.unauthorized,GC사쿠라의 API 키가 거부되었습니다. SSP를 최신 버전으로 업데이트해 주십시오.
+info.gcsakura.servererror,GC사쿠라가 등록을 처리할 수 없었습니다. 나중에 다시 시도해 주십시오.
 
 info.archivepassword.first,이 아카이브/NAR은 비밀번호로 보호되어 있습니다.\n비밀번호를 입력해 주십시오.
 info.archivepassword.retry,비밀번호가 틀렸습니다.\n올바른 비밀번호를 입력해 주십시오.
@@ -104,6 +111,8 @@ resource.setting.sstp.close,벌룬이 닫힐 때 함께 닫기,실행된 상태 
 resource.setting.update,표준(타 처리계 호환),엄격(SSP 표준 설정),복구 모드(모든 파일 체크)
 resource.aboutghost.select,고스트 정보...,쉘 정보...,벌룬 정보...
 resource.explorer.select,고스트,쉘,벌룬,헤드라인,플러그인
+resource.explorer.prevboot,이전에 실행 중
+resource.explorer.nonfavorite,즐겨찾기 아님
 
 resource.setting.ghostcloseduration,고스트를 닫을 때까지의 시간
 resource.setting.title,SSP: 설정
